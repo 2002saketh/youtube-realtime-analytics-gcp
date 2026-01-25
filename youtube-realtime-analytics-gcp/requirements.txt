@@ -1,0 +1,5 @@
+apache-beam[gcp]
+google-api-python-client
+google-cloud-pubsub
+google-cloud-bigquery
+apache-airflow[gcp]
