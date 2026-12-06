@@ -11,7 +11,7 @@ default_args = {
 with DAG(
     dag_id="youtube_realtime_pipeline",
     schedule_interval="@hourly",
-    default_args=default_args,
+    default_args=default_args, 
     catchup=False
 ) as dag:
 
