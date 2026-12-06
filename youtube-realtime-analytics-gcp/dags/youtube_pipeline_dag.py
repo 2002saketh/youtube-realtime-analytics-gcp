@@ -4,7 +4,7 @@ from airflow.operators.bash import BashOperator
 from datetime import datetime
 
 default_args = {
-    "start_date": datetime(2025, 1, 1),
+    "start_date": datetime(2026, 1, 1),
     "retries": 1
 }
 
